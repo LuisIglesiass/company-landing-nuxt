@@ -3,7 +3,8 @@
 	--surface:      #D9D9D9;   /* light cards */
 	--surface-ink:  #031837;   /* dark cards */
 	--text:         #0b1220;
-	--muted:        #6b7280;
+	--muted:        #ffffffc0;
+	--hero-title: 	#F5F5F5;
   
 	--primary:      #007FFF;   /* buttons & links */
 	--primary-600:  #0000EE;

@@ -15,10 +15,11 @@ body {
   text-rendering: optimizeLegibility;
 }
 
-h1 { font-weight: 800; letter-spacing: -.01em; font-size: clamp(1.8rem, 2.6vw, 2.4rem); }
-h2 { font-weight: 700; letter-spacing: -.005em; font-size: clamp(1.25rem, 1.8vw, 1.5rem); }
-h3 { font-weight: 600; font-size: clamp(1.05rem, 1.4vw, 1.15rem); }
-p  { color: var(--muted); font-size: clamp(.95rem, 1.2vw, 1rem); }
+h1 { font-weight: 700; letter-spacing: -.01em; font-size: clamp(1.8rem, 2.6vw, 2.4rem); }
+h2 { font-weight: 500; letter-spacing: -.005em; font-size: clamp(1.25rem, 1.8vw, 1.5rem); }
+h3 { font-weight: 400; font-size: clamp(1.05rem, 1.4vw, 1.15rem); }
+p  { font-weight: 600; color: var(--bg); font-size: clamp(.95rem, 1.2vw, 1rem); }
+span { font-weight: 600; color: #D9D9D9;}
 
 a:hover { color: var(--primary); }
 :focus-visible {
@@ -31,12 +32,13 @@ a:hover { color: var(--primary); }
   gap: .5rem;
   background: var(--primary);
   color: #fff;
+  margin-top: .5rem;
   padding: .75rem 1rem;
   border: 0; border-radius: var(--radius);
   box-shadow: 0 10px 20px rgba(37,99,235,.18);
   transition: transform .15s ease, filter .2s ease, box-shadow .2s ease;
 }
-.btn:hover { transform: translateY(-2px); filter: brightness(1.07); box-shadow: 0 12px 26px rgba(37,99,235,.26); }
+.btn:hover { transform: translateY(-2.5px); color: #000; box-shadow: 0 10px 25px rgba(37,99,235,.26); }
 .btn:active { transform: translateY(0); }
 
 .btn-ghost {
