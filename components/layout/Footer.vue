@@ -9,7 +9,7 @@
         CompanyLanding
       </p>
       <p class="footer-copy">
-        © 2025 CompanyLanding. Alle Rechte vorbehalten.
+        © 2025 Made by Luis Iglesias. Alle Rechte vorbehalten.
       </p>
     </div>
   </footer>
