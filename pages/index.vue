@@ -79,7 +79,7 @@ const mainArticles: MainArticle[] = [
     datetime: '2025-06-21',
     dateLabel: '15/15 21.06.2025',
     tag: 'Technologie',
-    title: '26/35 SemiBold HKCM-Wochenvorschau …',
+    title: '26/35 SemiBold HKCM-Wochenvorschau: Zentrale Wirtschaftsdaten aus Deutschland, Eurozone und Übersee im Fokus',
     body:
       'In der laufenden Woche vom 20. bis 27. Oktober 2025 stehen zentrale Wachstums-, Inflations- und Konjunkturdaten aus den wichtigsten Volkswirtschaften im Fokus. Nachdem am gestrigen Montag bereits wichtige chinesische BIP-Zahlen veröffentlicht wurden, folgen in den kommenden Tagen kanadische Verbraucherpreise, deutsche Einkaufsmanagerindizes und US-Inflationsdaten.',
     linkHref: '#',
