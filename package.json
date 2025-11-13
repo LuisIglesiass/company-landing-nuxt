@@ -7,7 +7,8 @@
     "dev": "nuxt dev",
     "generate": "nuxt generate",
     "preview": "nuxt preview",
-    "postinstall": "nuxt prepare"
+    "postinstall": "nuxt prepare",
+    "lint:css": "stylelint \"assets/styles/**/*.css\" \"components/**/*.{vue,css}\" \"pages/**/*.{vue,css}\""
   },
   "dependencies": {
     "gsap": "^3.13.0",

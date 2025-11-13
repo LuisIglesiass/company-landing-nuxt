@@ -1,31 +1,42 @@
 :root {
-	--bg:           #F5F5F5;   /* background */
-	--surface:      #D9D9D9;   /* light cards */
-	--surface-ink:  #031837;   /* dark cards */
+	/* Colors */
+	--bg:           #F5F5F5;
+	--surface:      #D9D9D9;
+	--surface-ink:  #031837;
 	--text:         #0b1220;
-	--muted:        #ffffffc0;
+	--muted:        #9b9a9a;
 	--hero-title: 	#F5F5F5;
-  
-	--primary:      #007FFF;   /* buttons & links */
+
+	--primary:      #007FFF;
 	--primary-600:  #0000EE;
 	--primary-200:  #c7d2fe;
-  
+
+	--parragraph:       #848484;
+	--parragraph-dark:  #cecece;
+
 	--border:       #e5e7eb;
-  
-	/* Typografie */
+
+	/* Typography */
 	--font-sans: "Montserrat", system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
-  
-	/* Scales */
-	--radius: 35px;
+
+	/* Radius & shadows */
+	--radius: 10px;
+	--radius-btn: 30px;
 	--radius-sm: 10px;
-  
+
 	--shadow-sm: 0 6px 18px rgba(0,0,0,.06);
 	--shadow-md: 0 12px 30px rgba(0,0,0,.08);
 	--shadow-lg: 0 18px 50px rgba(0,0,0,.12);
-  
-	/* Container + breakpoints */
+
+	/* Layout */
 	--container: 1120px;
 	--bp-md: 768px;
 	--bp-lg: 1024px;
 	--bp-xl: 1280px;
-  }
+
+	/* Article layout */
+	--media-max: 480px;
+	--article-indent: 1rem;
+	--article-text-max: 90%;
+	--article-text-indent: 8%;
+}
