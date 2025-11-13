@@ -1,75 +1,60 @@
-# Nuxt Minimal Starter
+# Company Landing — Nuxt 4
 
-Look at the [Nuxt documentation](https://nuxt.com/docs/getting-started/introduction) to learn more.
+This project is a clean and modern landing page built with Nuxt 4 as part of a technical assignment.
+My goal was to deliver a simple, fast and well-structured page with good accessibility and smooth micro-animations.
 
-## Setup
 
-Make sure to install dependencies:
+## 🌟 What’s inside
+- Nuxt 4 + Vue 3 with <script setup>
+- GSAP for small, elegant animations
+- Responsive layout from mobile → desktop
+- Clean CSS architecture using PostCSS, layers and design tokens
+- Accessible markup (ARIA, skip link, focus styles)
+- Stylelint + ESLint for consistent code quality
 
-```bash
-# npm
-npm install
 
-# pnpm
+## 📌 Features
+
+### Hero Section
+- Entrance animation using GSAP
+- Floating avatar effect
+- 	Styled button and clear typography
+
+### Articles
+- 	Two article variants (default + dark)
+- 	Content rendered from data arrays
+- 	Balanced spacing and readable layout
+
+### Schlagzeilen (Headlines)
+- 	Expandable items with a custom smooth animation
+- 	Clickable title and body
+- 	Fully keyboard accessible
+
+### Small Teasers
+- 	Compact cards with image + headline
+- 	Works well on all screen sizes
+
+⸻
+
+## 📱 Responsive Design
+
+The entire page is responsive, with a mobile-first layout and grid adjustments for tablets and large screens.
+
+⸻
+
+### 🛠️ Running the project
+```
 pnpm install
-
-# yarn
-yarn install
-
-# bun
-bun install
-```
-
-## Development Server
-
-Start the development server on `http://localhost:3000`:
-
-```bash
-# npm
-npm run dev
-
-# pnpm
 pnpm dev
-
-# yarn
-yarn dev
-
-# bun
-bun run dev
 ```
 
-## Production
-
-Build the application for production:
-
-```bash
-# npm
-npm run build
-
-# pnpm
+Build:
+```
 pnpm build
-
-# yarn
-yarn build
-
-# bun
-bun run build
 ```
 
-Locally preview production build:
+### 🚀 Deployment
 
-```bash
-# npm
-npm run preview
+The project is prepared for Vercel (using pnpm and Nuxt 4 defaults).
 
-# pnpm
-pnpm preview
-
-# yarn
-yarn preview
-
-# bun
-bun run preview
-```
-
-Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
+### Made by Luis Iglesias for Flow4
