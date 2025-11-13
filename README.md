@@ -34,13 +34,11 @@ My goal was to deliver a simple, fast and well-structured page with good accessi
 - 	Compact cards with image + headline
 - 	Works well on all screen sizes
 
-⸻
 
 ## 📱 Responsive Design
 
 The entire page is responsive, with a mobile-first layout and grid adjustments for tablets and large screens.
 
-⸻
 
 ### 🛠️ Running the project
 ```
