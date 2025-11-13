@@ -16,7 +16,7 @@ const {
 </script>
 
 <template>
-  <aside class="schlagzeilen">
+  <aside class="schlagzeilen" aria-labelledby="schlagzeilen-heading">
     <header>
       <h2 id="schlagzeilen-heading">
         {{ title }}

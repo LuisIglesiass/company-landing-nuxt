@@ -118,6 +118,7 @@ const smallTeasers = [
 </script>
 
 <template>
+  <a href="#main" class="skip-link">Skip to main content</a>
   <main id="main">
     <!-- HERO -->
     <Hero />
